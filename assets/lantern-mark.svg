@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Launch Lantern mark</title>
+  <desc id="desc">A compact lantern with a bright launch spark inside.</desc>
+  <defs>
+    <linearGradient id="body" x1="32" y1="18" x2="132" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#134e4a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="56%" r="44%">
+      <stop stop-color="#fde68a"/>
+      <stop offset="0.58" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </radialGradient>
+  </defs>
+  <rect width="160" height="160" rx="36" fill="#ecfeff"/>
+  <path d="M59 28h42l8 18H51l8-18Z" fill="url(#body)"/>
+  <path d="M52 46h56l15 82H37l15-82Z" fill="url(#body)"/>
+  <path d="M63 60h34l9 52H54l9-52Z" fill="#f8fafc"/>
+  <path d="M80 67c13 13 19 24 19 34 0 12-8 21-19 21s-19-9-19-21c0-10 6-21 19-34Z" fill="url(#glow)"/>
+  <path d="M76 91h8v24h-8z" fill="#fff7ed" opacity=".92"/>
+  <path d="M68 99h24v8H68z" fill="#fff7ed" opacity=".92"/>
+  <path d="M58 28c0-12 9-20 22-20s22 8 22 20" fill="none" stroke="#134e4a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M45 128h70" stroke="#134e4a" stroke-width="10" stroke-linecap="round"/>
+</svg>

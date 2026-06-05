@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Launch Lantern</title>
+    <meta name="description" content="A release-readiness checklist for App Junky prototypes.">
+    <link rel="icon" href="./assets/lantern-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero" aria-labelledby="app-title">
+        <div class="hero-copy">
+          <img class="mark" src="./assets/lantern-mark.svg" alt="" aria-hidden="true">
+          <div>
+            <h1 id="app-title">Launch Lantern</h1>
+            <p>Turn a prototype into a releasable App Junky project without missing the quiet little steps.</p>
+          </div>
+        </div>
+        <div class="progress-card" aria-label="Launch progress">
+          <strong id="progressLabel">0%</strong>
+          <span>release ready</span>
+          <div class="progress-track" aria-hidden="true">
+            <div id="progressFill"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workspace" aria-label="Launch checklist workspace">
+        <form class="setup-panel" id="setupForm">
+          <label>
+            Project name
+            <input id="projectName" type="text" autocomplete="off" placeholder="Launch Lantern">
+          </label>
+          <label>
+            Repo slug
+            <input id="repoSlug" type="text" autocomplete="off" placeholder="app-junky-launch-lantern">
+          </label>
+          <label>
+            GitHub owner
+            <input id="ownerName" type="text" autocomplete="off" placeholder="Nubles">
+          </label>
+          <div class="button-row">
+            <button class="primary" type="button" id="copyNotes">Copy Notes</button>
+            <button type="button" id="resetAll">Reset</button>
+          </div>
+        </form>
+
+        <section class="checklist-panel" aria-label="Release checklist">
+          <div class="panel-heading">
+            <h2>Release path</h2>
+            <span id="countLabel">0 of 0 done</span>
+          </div>
+          <div id="checklist" class="checklist"></div>
+        </section>
+
+        <aside class="notes-panel" aria-label="Generated launch notes">
+          <div class="panel-heading">
+            <h2>Launch notes</h2>
+            <span id="saveLabel">Saved locally</span>
+          </div>
+          <pre id="notesOutput"></pre>
+        </aside>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
